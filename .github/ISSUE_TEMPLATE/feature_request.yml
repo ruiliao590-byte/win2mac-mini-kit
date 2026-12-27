@@ -1,0 +1,16 @@
+name: 新模块或功能建议 / Feature Request
+description: 建议新增 Windows 转 Mac mini 常见痛点的适配模块或预设
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的具体痛点是什么？
+      placeholder: 例如：从 Windows 转过来后，在某场景下非常不习惯……
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的实现方式（可选）
+      placeholder: 希望加到哪个模块，或者希望支持哪些预设/检查项？

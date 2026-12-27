@@ -1,0 +1,36 @@
+name: Bug 反馈 / Bug Report
+description: 反馈脚本报错、按键不生效或文档与实际系统版本不一致的问题
+labels: ["bug"]
+body:
+  - type: input
+    id: env
+    attributes:
+      label: 本机环境（macOS 版本 & 芯片）
+      placeholder: 例如：macOS 15.x / Mac mini M4（请勿填写序列号或个人隐私）
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及模块
+      options:
+        - "01 · 键鼠 Windows 化"
+        - "02 · 桌面与窗口效率"
+        - "03 · 屏幕与平板扩展"
+        - "04 · 远程与电源排障"
+        - "05 · 外置盘与装机清单"
+        - "start.sh / restore.sh / SKILL.md"
+    validations:
+      required: true
+  - type: textarea
+    id: desc
+    attributes:
+      label: 复现步骤与现象
+      placeholder: 执行了哪条命令，预期结果是什么，实际发生了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 报错输出（请先脱敏去掉用户名/IP）
+      render: shell
