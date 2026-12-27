@@ -1,0 +1,22 @@
+# win2mac-mini-kit 精选装机清单（Windows 转 Mac mini 新手推荐）
+# 使用方式：brew bundle --file=modules/05-storage-apps/Brewfile
+# 或者运行：bash modules/05-storage-apps/install-apps.sh
+
+# --- 键鼠与窗口 Windows 化 ---
+cask "karabiner-elements"      # 强大改键（Ctrl<->Cmd、多模式外接键盘适配）
+cask "linearmouse"             # 独立控制鼠标滚轮方向、关闭指针加速
+cask "alt-tab"                 # Windows 风格按“每个窗口”切换预览
+
+# --- 效率与菜单栏 ---
+cask "raycast"                 # 快速启动器 + Win+V 风格剪贴板历史
+cask "jordanbaird-ice"         # 免费开源的菜单栏图标收纳工具
+
+# --- 显示与平板串流 ---
+cask "betterdisplay"           # 2K 屏 HiDPI / 无头虚拟屏
+cask "sunshine"                # 高帧率低延迟串流服务端（配合 Moonlight）
+cask "android-platform-tools"  # adb 工具（纯离线 USB 有线连平板）
+
+# --- 日常基础工具 ---
+cask "keka"                    # 极好用的解压缩工具（替代 WinRAR / 7-Zip）
+cask "iina"                    # macOS 现代全能本地视频播放器（替代 PotPlayer）
+cask "pearcleaner"             # 开源彻底卸载工具（清理软件残留文件）

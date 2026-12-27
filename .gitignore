@@ -1,0 +1,11 @@
+.DS_Store
+*.bak
+*.bak-*
+*.tmp
+*.log
+.env
+.env.*
+local-config.*
+backups/
+__pycache__/
+*.pyc
